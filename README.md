@@ -1,5 +1,7 @@
 # Second Brain - 投研交易助手
 
+![Second Brain Screenshot](https://github.com/user-attachments/assets/31defa9a-682c-417f-b473-94d91f08e1e4)
+
 本地桌面端投研交易辅助工具，支持信息整合、执行计划管理、倒计时提醒和思维图谱。
 
 ## 功能
