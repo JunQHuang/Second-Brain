@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build-output/
+build-out2/
+release/
+.vite/
+*.zip
+data/
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+secondhand/
+image/
+src/assets/
