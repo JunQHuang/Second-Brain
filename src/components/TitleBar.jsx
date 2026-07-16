@@ -1,6 +1,5 @@
 import React from 'react'
-import { Minus, Square, X } from 'lucide-react'
-import avatar from '../assets/avatar.jpg'
+import { Minus, Square, X, Brain } from 'lucide-react'
 
 export default function TitleBar() {
   const isElectron = !!window.electronAPI
@@ -11,7 +10,7 @@ export default function TitleBar() {
       <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#d4e4dc] to-transparent" />
       <div className="flex items-center gap-2.5">
         <div className="w-8 h-8 rounded-xl overflow-hidden border border-[#e4ece8] bg-white shadow-sm shadow-[#1a3040]/5">
-          <img src={avatar} alt="Second Brain" className="w-full h-full object-cover" draggable="false" />
+          <Brain size={16} className="w-full h-full p-1 text-[#4a8a9a]" />
         </div>
         <span className="text-sm font-bold text-[#1a3040] tracking-wider" style={{letterSpacing:'0.08em'}}>Second Brain</span>
         <span className="text-[9px] text-[#9ab0a8] font-mono">v1.0</span>
