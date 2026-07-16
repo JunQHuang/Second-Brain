@@ -3,7 +3,7 @@ import { BarChart3, ExternalLink, RefreshCw, Play, Square, Terminal, Settings } 
 
 const QUANT_URL = 'http://127.0.0.1:5000'
 const DEFAULT_CMD = 'python app.py'
-const DEFAULT_CWD = 'E:\\Github项目\\MultiFactorML\\dashboard'
+const DEFAULT_CWD = ''
 const LS_KEY = 'quant_server_config'
 
 function loadConfig() {

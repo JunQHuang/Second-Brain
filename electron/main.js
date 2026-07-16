@@ -244,7 +244,7 @@ function createWindow() {
   // ─── Hermes Agent ───
   const HERMES_DIR = '\\\\wsl.localhost\\Ubuntu-22.04\\home\\USER\\.hermes'
   const HERMES_API_PORT = 8642
-  const HERMES_API_KEY = 'hermes-local-2024'
+  const HERMES_API_KEY = process.env.HERMES_API_KEY || ''
 
   let _hermesWslIp = null
   let _hermesWslIpTime = 0
